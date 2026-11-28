@@ -10,7 +10,7 @@ dependencies:
   - ouitoulia:themethla
 
 # Information added by GitHub Action packaging script on 2026-11-28
-version: '1.28.0'
+version: '1.29.0'
 project: 'Keryx'
-datestamp: 1795875665
-message: ' fix release pipeline tag conflict'
+datestamp: 1795880465
+message: ' update config'
