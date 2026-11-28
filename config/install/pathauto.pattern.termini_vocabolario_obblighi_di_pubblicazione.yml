@@ -6,7 +6,7 @@ dependencies:
 id: termini_vocabolario_obblighi_di_pubblicazione
 label: 'Termini vocabolario obblighi di pubblicazione'
 type: 'canonical_entities:taxonomy_term'
-pattern: 'amministrazione-trasparente/obblighi-di-pubblicazione/[term:name]'
+pattern: '/amministrazione-trasparente/obblighi-di-pubblicazione/[term:name]'
 selection_criteria:
   34e00630-d83a-4aeb-b754-459574b6a6c8:
     id: 'entity_bundle:taxonomy_term'
