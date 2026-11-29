@@ -9,8 +9,8 @@ dependencies:
   - ouitoulia:lexika
   - ouitoulia:themethla
 
-# Information added by GitHub Action packaging script on 2026-11-28
-version: '1.29.0'
+# Information added by GitHub Action packaging script on 2026-11-29
+version: '2.0.0'
 project: 'Keryx'
-datestamp: 1795880465
-message: ' update config'
+datestamp: 1795946849
+message: ' require Drupal 11 and update configuration'
