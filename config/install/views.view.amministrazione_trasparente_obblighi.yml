@@ -28,6 +28,9 @@ dependencies:
     - taxonomy.vocabulary.tipologia_documenti
     - taxonomy.vocabulary.tipologia_strutture
   content:
+    - 'taxonomy_term:obblighi_di_pubblicazione:5be9e240-3dfa-441c-b014-6f18635156e0'
+    - 'taxonomy_term:obblighi_di_pubblicazione:c79a6f8c-88f5-4b91-b5ed-686c3ec8391e'
+    - 'taxonomy_term:obblighi_di_pubblicazione:e2f96cdd-79d4-4e68-aa18-2429517eb66e'
     - 'taxonomy_term:ruoli_persona:914018e0-ab02-42f7-9e4a-2b01db615e91'
     - 'taxonomy_term:ruoli_persona:9533fe20-a536-4433-88d3-010725212b20'
     - 'taxonomy_term:tipologia_strutture:c289aefc-9b85-40b0-92b2-ac975a32624e'
@@ -689,24 +692,6 @@ display:
             multiple: false
             remember_roles:
               authenticated: authenticated
-              anonymous: '0'
-              ex_amministrativo: '0'
-              ex_collaboratore: '0'
-              ex_dirigente: '0'
-              ex_docente: '0'
-              ex_dsga: '0'
-              ex_tecnico: '0'
-              personale_docente: '0'
-              personale_non_docente: '0'
-              collaboratore: '0'
-              direttore_amministrativo_dsga_: '0'
-              personale_amministrativo: '0'
-              personale_tecnico: '0'
-              amministrazione_sito: '0'
-              amministratore: '0'
-              capo_redattore: '0'
-              redattore: '0'
-              dirigente_scolastico: '0'
             placeholder: ''
           is_grouped: false
           group_info:
@@ -746,24 +731,6 @@ display:
             multiple: false
             remember_roles:
               authenticated: authenticated
-              anonymous: '0'
-              ex_amministrativo: '0'
-              ex_collaboratore: '0'
-              ex_dirigente: '0'
-              ex_docente: '0'
-              ex_dsga: '0'
-              ex_tecnico: '0'
-              personale_docente: '0'
-              personale_non_docente: '0'
-              collaboratore: '0'
-              direttore_amministrativo_dsga_: '0'
-              personale_amministrativo: '0'
-              personale_tecnico: '0'
-              amministrazione_sito: '0'
-              amministratore: '0'
-              capo_redattore: '0'
-              redattore: '0'
-              dirigente_scolastico: '0'
             reduce: false
           is_grouped: false
           group_info:
@@ -844,6 +811,7 @@ display:
           empty_table: false
           caption: ''
           description: ''
+          class: ''
       row:
         type: 'entity:node'
         options:
@@ -1696,24 +1664,6 @@ display:
             multiple: false
             remember_roles:
               authenticated: authenticated
-              anonymous: '0'
-              ex_amministrativo: '0'
-              ex_collaboratore: '0'
-              ex_dirigente: '0'
-              ex_docente: '0'
-              ex_dsga: '0'
-              ex_tecnico: '0'
-              personale_docente: '0'
-              personale_non_docente: '0'
-              collaboratore: '0'
-              direttore_amministrativo_dsga_: '0'
-              personale_amministrativo: '0'
-              personale_tecnico: '0'
-              amministrazione_sito: '0'
-              amministratore: '0'
-              capo_redattore: '0'
-              redattore: '0'
-              dirigente_scolastico: '0'
             reduce: false
           is_grouped: false
           group_info:
@@ -1827,6 +1777,7 @@ display:
           empty_table: false
           caption: 'Estremi degli atti di conferimento di incarichi di collaborazione o di consulenza in formato tabellare'
           description: ''
+          class: ''
       row:
         type: 'entity:node'
         options:
@@ -2686,24 +2637,6 @@ display:
             multiple: false
             remember_roles:
               authenticated: authenticated
-              anonymous: '0'
-              ex_amministrativo: '0'
-              ex_collaboratore: '0'
-              ex_dirigente: '0'
-              ex_docente: '0'
-              ex_dsga: '0'
-              ex_tecnico: '0'
-              personale_docente: '0'
-              personale_non_docente: '0'
-              collaboratore: '0'
-              direttore_amministrativo_dsga_: '0'
-              personale_amministrativo: '0'
-              personale_tecnico: '0'
-              amministrazione_sito: '0'
-              amministratore: '0'
-              capo_redattore: '0'
-              redattore: '0'
-              dirigente_scolastico: '0'
             reduce: false
           is_grouped: false
           group_info:
@@ -2817,6 +2750,7 @@ display:
           empty_table: false
           caption: 'Estremi degli atti di conferimento di incarichi di collaborazione o di consulenza in formato tabellare'
           description: ''
+          class: ''
       row:
         type: 'entity:node'
         options:
@@ -3632,6 +3566,7 @@ display:
           empty_table: false
           caption: 'Elenco dei progetti finanziati'
           description: ''
+          class: ''
       row:
         type: 'entity:node'
         options:
@@ -4348,24 +4283,6 @@ display:
             multiple: false
             remember_roles:
               authenticated: authenticated
-              anonymous: '0'
-              ex_amministrativo: '0'
-              ex_collaboratore: '0'
-              ex_dirigente: '0'
-              ex_docente: '0'
-              ex_dsga: '0'
-              ex_tecnico: '0'
-              personale_docente: '0'
-              personale_non_docente: '0'
-              collaboratore: '0'
-              direttore_amministrativo_dsga_: '0'
-              personale_amministrativo: '0'
-              personale_tecnico: '0'
-              amministrazione_sito: '0'
-              amministratore: '0'
-              capo_redattore: '0'
-              redattore: '0'
-              dirigente_scolastico: '0'
             reduce: false
           is_grouped: false
           group_info:
@@ -4551,6 +4468,7 @@ display:
           empty_table: false
           caption: 'Documenti di gara in formato tabellare'
           description: ''
+          class: ''
       row:
         type: 'entity:node'
         options:
