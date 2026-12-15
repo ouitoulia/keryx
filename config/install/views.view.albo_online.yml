@@ -458,6 +458,9 @@ display:
               secondary_label: 'Opzioni avanzate'
               secondary_open: false
               reset_button_always_show: false
+              preserve_url_params: false
+              preserve_url_params_list: ''
+              custom_css_class: ''
             filter:
               title:
                 plugin_id: default
@@ -466,6 +469,7 @@ display:
                   collapsible: false
                   collapsible_disable_automatic_open: false
                   is_secondary: false
+                  no_reset: false
                   hide_label: false
               field_protocollo_value:
                 plugin_id: default
@@ -474,6 +478,7 @@ display:
                   collapsible: false
                   collapsible_disable_automatic_open: false
                   is_secondary: false
+                  no_reset: false
                   hide_label: false
               field_anno_scolastico_target_id:
                 plugin_id: bef
@@ -485,6 +490,7 @@ display:
                   collapsible: false
                   collapsible_disable_automatic_open: false
                   is_secondary: false
+                  no_reset: false
                   hide_label: false
                 select_all_none: false
                 select_all_none_nested: false
