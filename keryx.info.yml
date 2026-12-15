@@ -10,7 +10,7 @@ dependencies:
   - ouitoulia:themethla
 
 # Information added by GitHub Action packaging script on 2026-12-15
-version: '2.1.0'
+version: '2.1.1'
 project: 'Keryx'
-datestamp: 1797351660
-message: ' update Albo online view for Better Exposed Filters 8'
+datestamp: 1797353504
+message: ' fix AUSA code and automatic quarterly absence rate settings'
