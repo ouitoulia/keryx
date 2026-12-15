@@ -9,8 +9,8 @@ dependencies:
   - ouitoulia:lexika
   - ouitoulia:themethla
 
-# Information added by GitHub Action packaging script on 2026-11-29
-version: '2.0.0'
+# Information added by GitHub Action packaging script on 2026-12-15
+version: '2.1.0'
 project: 'Keryx'
-datestamp: 1795946849
-message: ' require Drupal 11 and update configuration'
+datestamp: 1797351660
+message: ' update Albo online view for Better Exposed Filters 8'
