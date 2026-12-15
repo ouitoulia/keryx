@@ -12,3 +12,6 @@ keryx.settings:
       type: string
       label: 'Codice AUSA'
 
+    tassi_assenza_trimestrali_auto:
+      type: boolean
+      label: 'Gestione automatica dei tassi di assenza trimestrali'

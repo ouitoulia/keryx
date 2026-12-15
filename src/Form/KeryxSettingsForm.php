@@ -113,7 +113,7 @@ class KeryxSettingsForm extends ConfigFormBase {
       ->set('usr_ptpct_url', $form_state->getValue('usr_ptpct_url'))
       ->set('perla_pa_url', $form_state->getValue('perla_pa_url'))
       ->set('codice_ausa', $form_state->getValue('codice_ausa'))
-      ->set('codice_ausa', $form_state->getValue('tassi_assenza_trimestrali_auto'))
+      ->set('tassi_assenza_trimestrali_auto', (bool) $form_state->getValue('tassi_assenza_trimestrali_auto'))
       ->save();
 
     parent::submitForm($form, $form_state);
