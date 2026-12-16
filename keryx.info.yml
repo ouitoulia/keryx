@@ -9,8 +9,8 @@ dependencies:
   - ouitoulia:lexika
   - ouitoulia:themethla
 
-# Information added by GitHub Action packaging script on 2026-12-15
-version: '2.1.1'
+# Information added by GitHub Action packaging script on 2026-12-16
+version: '2.2.0'
 project: 'Keryx'
-datestamp: 1797353504
-message: ' fix AUSA code and automatic quarterly absence rate settings'
+datestamp: 1797417061
+message: ' require Drupal 11.5 and update configuration'
